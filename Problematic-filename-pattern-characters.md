@@ -8,3 +8,12 @@ Android:
 
 Windows:
 - " " (whitespace) at end of folder name
+- "." (dot) at the end of a file/folder name
+- "\" as part of folder/file name
+- "/" as part of folder/file name
+- ":" as part of folder/file name
+- "*" as part of folder/file name
+- "?" as part of folder/file name
+- """ as part of folder/file name
+- "<", ">" as part of folder/file name
+- "|" as part of folder/file name
